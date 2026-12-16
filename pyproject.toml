@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-packaging-compliance"
+version = "0.9.0a0"
+description = "Private-deployment packaging compliance review platform"
+requires-python = ">=3.11"
+dependencies = ["fastapi>=0.115,<1", "uvicorn[standard]>=0.30,<1", "pydantic>=2.8,<3", "python-multipart>=0.0.9", "Pillow>=10.0", "pypdf>=5.0,<7"]
+
+[project.optional-dependencies]
+desktop = ["PySide6>=6.7,<7"]
+ocr = ["paddleocr>=2.7,<3", "PyMuPDF>=1.24"]
+test = ["pytest>=8.0", "httpx>=0.27"]
+vision = ["pyzbar>=0.1.9"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

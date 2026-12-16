@@ -1,0 +1,4 @@
+# 可选：扫描版PDF渲染与本地OCR
+-r requirements.txt
+paddleocr>=2.7,<3
+PyMuPDF>=1.24
